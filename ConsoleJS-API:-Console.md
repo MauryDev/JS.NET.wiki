@@ -24,7 +24,7 @@ Emite uma mensagem de informação. A cor do texto é branco.
 
 Inicia um contador de tempo com o nome especificado no parâmetro `timername`.
 
-`console.timeEnd(timrename)`
+`console.timeEnd(timername)`
 
 Finaliza um contador de tempo com o nome especificado no parâmetro `timername` e emite o tempo e registros do contador de tempo em milisegundos desde o seu início. A cor do texto é branco.
 
