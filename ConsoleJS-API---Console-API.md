@@ -37,3 +37,39 @@ Mostra o valor de quantas vezes foi chamada a label. A cor do texto é branco.
 `toString()`
 
 Retorna uma string `[object Console]`
+
+### Examples
+
+Hello World!:
+```js
+console.log("Hello World!");
+console.error("Hello World!");
+console.info("Hello World!");
+console.warn("Hello World!");
+```
+![](https://github.com/MauryDev/JS.NET/blob/master/src/Capturar1.PNG)
+
+Console Timer:
+```js
+console.time();
+console.timeEnd();
+```
+![](https://github.com/MauryDev/JS.NET/blob/master/src/Capturar2.PNG)
+
+Console Count:
+```js
+var usuario = "";
+
+function cumprimentar() {
+  console.count();
+  return "olá " + usuario;
+}
+
+usario = "bob";
+cumprimentar();
+usario = "alice";
+cumprimentar();
+cumprimentar();
+console.count();
+```
+![](https://github.com/MauryDev/JS.NET/blob/master/src/Capturar3.PNG)
