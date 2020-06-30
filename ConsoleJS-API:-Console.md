@@ -1,10 +1,8 @@
-# ConsoleJS API
-
-## Console API
+# Console
 
 Essa ferramenta é usada pra interagir com o console app.
 
-### Métodos
+## Métodos
 
 `console.log(...params)`
 
@@ -38,7 +36,7 @@ Mostra o valor de quantas vezes foi chamada a label. A cor do texto é branco.
 
 Retorna uma string `[object Console]`
 
-### Examples
+## Examples
 
 Hello World!:
 ```js
